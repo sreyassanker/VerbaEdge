@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="NightAdjusted.Theme.VerbaEdge" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.VerbaEdge" parent="NightAdjusted.Theme.VerbaEdge">
+        <item name="android:forceDarkAllowed" tools:targetApi="29">false</item>
+    </style>
+
+    <style name="NightAdjusted.Theme.VerbaEdge.Splash" parent="Theme.SplashScreen">
+        <item name="android:windowLightStatusBar" tools:targetApi="23">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+
+    <style name="Theme.VerbaEdge.Splash" parent="NightAdjusted.Theme.VerbaEdge.Splash">
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash</item>
+        <item name="postSplashScreenTheme">@style/Theme.VerbaEdge</item>
+    </style>
+</resources>

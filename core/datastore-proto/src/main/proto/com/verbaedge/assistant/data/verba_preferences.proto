@@ -1,0 +1,56 @@
+/*
+ * Copyright 2026 VerbaEdge Contributors
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     https://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+syntax = "proto3";
+
+option java_package = "com.verbaedge.assistant.core.datastore";
+option java_multiple_files = true;
+
+enum ThemeBrandProto {
+    THEME_BRAND_OBSIDIAN = 0;
+    THEME_BRAND_AURORA = 1;
+}
+
+enum DarkThemeConfigProto {
+    DARK_THEME_CONFIG_DARK = 0;
+    DARK_THEME_CONFIG_FOLLOW_SYSTEM = 1;
+    DARK_THEME_CONFIG_LIGHT = 2;
+}
+
+enum ModelProfileProto {
+    MODEL_PROFILE_A_QWEN35_0_8B = 0;
+    MODEL_PROFILE_B_QWEN25_1_5B = 1;
+    MODEL_PROFILE_C_WHISPER_BASE_SWAP = 2;
+}
+
+message VerbaPreferencesProto {
+    ModelProfileProto active_profile = 1;
+    repeated string enabled_languages = 2;
+    string session_language = 3;
+    bool live_web_grounding_enabled = 4;
+    string searxng_base_url = 5;
+    bool allow_lan_http = 6;
+    string home_city_name = 7;
+    double home_city_lat = 8;
+    double home_city_lon = 9;
+    bool use_coarse_location = 10;
+    bool use_whisper_base_swap = 11;
+    bool hands_free_screen_off = 12;
+    ThemeBrandProto theme_brand = 13;
+    DarkThemeConfigProto dark_theme_config = 14;
+    bool use_dynamic_color = 15;
+    bool onboarding_completed = 16;
+}

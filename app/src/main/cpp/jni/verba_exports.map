@@ -1,0 +1,6 @@
+{
+  global:
+    Java_com_verbaedge_*;
+  local:
+    *;
+};
